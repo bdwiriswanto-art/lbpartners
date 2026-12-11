@@ -1,0 +1,6 @@
+{
+  "name": "KarsaSistem",
+  "description": "Jasa pengembangan sistem internal, instalasi CCTV real-time, setup server on-premise dan cloud, serta pengadaan perangkat IT dan networking perusahaan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
